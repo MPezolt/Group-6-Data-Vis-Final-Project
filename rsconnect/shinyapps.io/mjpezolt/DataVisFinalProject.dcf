@@ -1,0 +1,13 @@
+name: DataVisFinalProject
+title: DataVisFinalProject
+username: mjpezolt
+account: mjpezolt
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 18634904
+appGuid:
+bundleId: 12939211
+url: https://mjpezolt.shinyapps.io/DataVisFinalProject/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
